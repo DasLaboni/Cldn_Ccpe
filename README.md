@@ -1,0 +1,1 @@
+This repository contains molecular dynamics (MD) simulations and computational analysis of claudin-CPE toxin interactions, focusing on understanding structural mechanisms of toxin selectivity across claudin subtypes (3, 4, 9, 19).
